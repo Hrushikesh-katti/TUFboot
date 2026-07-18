@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+
+members = ["crates/animation", "crates/app", "crates/boot","crates/graphics","crates/platform"
+
+, "crates/theme", "crates/ui"]
